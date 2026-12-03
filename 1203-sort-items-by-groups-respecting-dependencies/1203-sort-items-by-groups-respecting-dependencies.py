@@ -1,43 +1,45 @@
 class Solution:
-    def sortItems(self, n: int, m: int, group: List[int], beforeItems: List[List[int]]) -> List[int]:
-        def ts(nodes, pred, succ):
-            order, no_pred = [], deque(node for node in nodes if not pred[node])
-            while no_pred:
-                node = no_pred.popleft()
-                order.append(node)
-                for s in succ[node]:
-                    pred[s].discard(node)
-                    if not pred[s]:
-                        no_pred.append(s)
-            return order if len(order) == len(nodes) else []
-        
-        group_to_items, new_group = defaultdict(set), m
-        for item in range(n):
-            if group[item] == -1: 
-                group[item] = new_group
-                new_group += 1
-            group_to_items[group[item]].add(item)
-        
-        intra_pred, intra_succ, inter_pred, inter_succ = defaultdict(set), defaultdict(set), defaultdict(set), defaultdict(set)
-        for item in range(n):
-            for before in beforeItems[item]:
-                if group[item] == group[before]:
-                    intra_pred[item].add(before)
-                    intra_succ[before].add(item)
-                else:
-                    inter_pred[group[item]].add(group[before])
-                    inter_succ[group[before]].add(group[item])
-        
-        groups_order = ts(list(group_to_items.keys()), inter_pred, inter_succ)
-        if not groups_order: 
+    def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]:
+        g = group[:]
+        for i in range(n):
+            if g[i] < 0:
+                g[i] = m
+                m += 1
+
+        adj = [[] for _ in range(n)]
+        indeg = [0] * n
+        gadj = [[] for _ in range(m)]
+        gin = [0] * m
+
+        for i, bs in enumerate(beforeItems):
+            gi = g[i]
+            indeg[i] = len(bs)
+            for j in bs:
+                adj[j].append(i)
+                gj = g[j]
+                if gj != gi:
+                    gadj[gj].append(gi)
+                    gin[gi] += 1
+
+        q = [i for i in range(n) if indeg[i] == 0]
+        for x in q:
+            for y in adj[x]:
+                indeg[y] -= 1
+                if indeg[y] == 0:
+                    q.append(y)
+        if len(q) < n:
             return []
-        
-        items_order = []
-        for grp in groups_order:
-            order = ts(group_to_items[grp], intra_pred, intra_succ)
-            if not order: 
-                return []
-            items_order.extend(order)
-        
-        return items_order
-   
+
+        gq = [i for i in range(m) if gin[i] == 0]
+        for x in gq:
+            for y in gadj[x]:
+                gin[y] -= 1
+                if gin[y] == 0:
+                    gq.append(y)
+        if len(gq) < m:
+            return []
+
+        members = [[] for _ in range(m)]
+        for x in q:
+            members[g[x]].append(x)
+        return [x for gr in gq for x in members[gr]]
