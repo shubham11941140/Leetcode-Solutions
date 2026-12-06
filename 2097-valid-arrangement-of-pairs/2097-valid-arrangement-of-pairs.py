@@ -1,29 +1,28 @@
 class Solution:
-    def validArrangement(self, pairs: List[List[int]]) -> List[List[int]]:
+    def validArrangement(self, pairs: list[list[int]]) -> list[list[int]]:
+        # graph represents adjacency list, inOutDeg tracks in/out degree difference
         graph = defaultdict(list)
-        in_degree = defaultdict(int)
-        out_degree = defaultdict(int)
-        for u, v in pairs:
-            graph[u].append(v)
-            out_degree[u] += 1
-            in_degree[v] += 1
-        # Find the starting node for Eulerian path
-        start = pairs[0][0]
-        for node in out_degree:
-            if out_degree[node] - in_degree[node] == 1:
-                start = node
+        inOutDeg = defaultdict(int)
+
+        # Build graph and count in/out degrees
+        for start, end in pairs:
+            graph[start].append(end)
+            inOutDeg[start] += 1  # out-degree
+            inOutDeg[end] -= 1    # in-degree
+
+        # Find starting node 
+        startNode = pairs[0][0] 
+        for node in inOutDeg:
+            if inOutDeg[node] == 1:
+                startNode = node
                 break
-        # Hierholzer's algorithm to find Eulerian path
-        def findEulerianPath(start):
-            stack = [start]
-            path = []
-            while stack:
-                node = stack[-1]
-                if graph[node]:
-                    next_node = graph[node].pop()
-                    stack.append(next_node)
-                else:
-                    path.append(stack.pop())
-            return path[::-1]
-        e = findEulerianPath(start)
-        return [[e[i], e[i + 1]] for i in range(len(e) - 1)]       
+
+        path = []
+        def dfs(curr):
+            while graph[curr]:
+                nextNode = graph[curr].pop()
+                dfs(nextNode)
+                path.append((curr, nextNode))
+
+        dfs(startNode)
+        return path[::-1]
