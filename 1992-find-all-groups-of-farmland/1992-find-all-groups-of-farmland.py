@@ -14,4 +14,4 @@ class Solution:
                         for q in range(j, y):
                             land[p][q] = 0
                     res.append([i, j, x - 1, y - 1])
-        return res        
+        return res
