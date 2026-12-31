@@ -330,6 +330,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0874-walking-robot-simulation](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/0874-walking-robot-simulation/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -586,6 +587,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/1622-fancy-sequence/) | Hard |
@@ -719,6 +721,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/0061-rotate-list/) | Medium |
+| [0146-lru-cache](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
@@ -908,4 +911,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
