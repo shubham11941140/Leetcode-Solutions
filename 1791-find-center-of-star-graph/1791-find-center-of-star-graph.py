@@ -5,7 +5,5 @@ class Solution:
         for i in edges:
             adj[i[0]].append(i[1])
             adj[i[1]].append(i[0])
-        #print(adj)
         l = [len(i) for i in adj]
-        #print(l)
         return l.index(max(l))
