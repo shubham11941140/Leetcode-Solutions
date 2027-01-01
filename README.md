@@ -434,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2540-minimum-common-value](https://github.com/shubham11941140/Leetcode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
@@ -931,4 +932,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shubham11941140/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
